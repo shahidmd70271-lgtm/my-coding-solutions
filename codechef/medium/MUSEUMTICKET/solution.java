@@ -9,7 +9,17 @@ class Codechef
 		Scanner sc=new Scanner(System.in);
 		int t=sc.nextInt();
 		while(t-->0){
-		    
+		     int n = sc.nextInt();
+            int min = Integer.MAX_VALUE;
+            int total = 0;
+
+            for (int i = 0; i < n; i++) {
+                int a = sc.nextInt();
+                min = Math.min(min, a);
+                total = total + min;
+            }
+
+            System.out.println(total); 
 		    
 		}
 
