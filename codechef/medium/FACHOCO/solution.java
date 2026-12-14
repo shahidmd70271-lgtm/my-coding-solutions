@@ -11,7 +11,7 @@ class Codechef
 		int b=sc.nextInt();
 		int c=sc.nextInt();
 		int total=a+b+c;
-		if(a+b==c||b+c==a||a+c==b){
+		if(total%2==0){
 		    System.out.println("YES");
 		}else{
 		    System.out.println("NO");
