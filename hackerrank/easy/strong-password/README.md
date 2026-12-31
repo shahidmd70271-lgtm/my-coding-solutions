@@ -67,7 +67,7 @@ The second line contains the password string. Each character is either a lowerca
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T14:59:03.980Z  
+**Submitted:** 2026-12-31T14:59:51.355Z  
 
 ```java
 import java.io.*;
@@ -108,18 +108,11 @@ class Result {
                 scount--;
             }
         }
-        int ans=0;
-        if(n<6){
-            int total=(6-n)-(dcount+ucount+lcount+scount);
-            if(total>0){
-                return (6-n);
-            }else{
-                ans=(6-n)+Math.abs(total); 
-            }
-        }else{
-            ans=dcount+ucount+lcount+scount;
-        }
-        return ans;
+        
+    int missingTypes = dcount + ucount + lcount + scount;
+    int missingLength = 6 - n;
+    
+    return Math.max(missingTypes, missingLength);
     }
 
 }
